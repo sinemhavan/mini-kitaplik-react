@@ -1,0 +1,113 @@
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f4d9f1;
+  color: #212529;
+  padding: 2rem;
+}
+
+h1 {
+  color: #343a40;
+  border-bottom: 4px solid #a11717;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.uygulama {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.sol-panel {
+  flex: 2;
+}
+
+.sag-panel {
+  flex: 1;
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.filtre-alani {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.arama-cubugu,
+.kategori-filtre {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.kitap-listesi {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.kitap-karti {
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.kitap-karti h3 {
+  margin: 0 0 0.25rem 0;
+}
+
+.kitap-karti p {
+  margin: 0;
+  color: #6c757d;
+}
+
+.favori-butonu {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.favori-butonu.favoride {
+  background-color: #fff3cd;
+  border-color: #ffe69c;
+  color: #664d03;
+}
+
+.favori-paneli h2 {
+  margin-top: 0;
+}
+
+.favori-paneli ul {
+  list-style: none;
+  padding: 0;
+}
+
+.favori-paneli li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.kaldir-butonu {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
